@@ -3,6 +3,8 @@ import matplotlib.animation as animation # type: ignore
 import time
 import iot_backend # type: ignore
 
+import utils.transport
+import utils.session
 data_time = []
 data_temp = []
 data_humidity = []
